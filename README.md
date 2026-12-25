@@ -4,7 +4,7 @@
 
 Smooth orthogonal decomposition (SOD) for modal identification and reduced-order
 modeling, in Python and base MATLAB. Nonlinear Dynamics Laboratory, University of
-Rhode Island. It is the common code base of a series of SOD papers in preparation.
+Rhode Island. The lab submitted its papers on reduced-order modeling and damping bias to the Journal of Sound and Vibration and its paper on harmonic nulling to Nonlinear Dynamics.
 
 SOD solves one real symmetric generalized eigenproblem,
 
